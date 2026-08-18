@@ -11,10 +11,10 @@ interests: [TypeScript, Python, Next.js, AI/RL, Systems]
 
 ### 🚀 Featured Work & Projects
 
-- 🎌 **[kana-dojo](https://github.com/Ciatel-Arlanta/kana-dojo)** — Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype *(Next.js, TypeScript)*
+- 🎨 **[chroma-shift](https://github.com/Ciatel-Arlanta/chroma-shift)** — Screenshot & SVG design theme remapper with OKLCH lightness preservation, CIEDE2000 perceptual clustering, and WCAG contrast auditing *(Next.js, React, TypeScript)*
 - 📱 **[LifeOS](https://github.com/Ciatel-Arlanta/LifeOS)** — Personal all-in-one productivity and lifestyle OS app *(Expo, React Native, TypeScript)*
-- ⚔️ **coc-rl-project** — Clash of Clans TH7 attack simulator & Gymnasium RL environment *(Python, RL)*
-- 🎙️ **[read-next-podcast-generator](https://github.com/Ciatel-Arlanta/read-next-podcast-generator)** — Automated podcast and audio digest generation tool *(Python)*
+- 💬 **[Fork-Chat](https://github.com/Ciatel-Arlanta/Fork-Chat)** — Dual-panel local LLM chat app with persistent context and ephemeral scratchpad chat *(FastAPI, Next.js, llama.cpp)*
+- 🎬 **[Binge-Scroller](https://github.com/Ciatel-Arlanta/Binge-Scroller)** — Reels-style endless vertical scrolling experience for local video files with smart chunking *(Python, Flutter)*
 
 ---
 
