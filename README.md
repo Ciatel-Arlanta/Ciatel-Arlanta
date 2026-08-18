@@ -3,18 +3,19 @@
 ```yaml
 role: Full-Stack Developer & Builder
 location: India
-focus: Modern Web Apps, Reinforcement Learning & Developer Tools
+focus: Modern Web Apps, Reinforcement Learning & AI Tools
 interests: [TypeScript, Python, Next.js, AI/RL, Systems]
 ```
 
 ---
 
-### 🚀 Featured Work & Projects
+### 📌 Pinned & Featured Projects
 
-- 🎨 **[chroma-shift](https://github.com/Ciatel-Arlanta/chroma-shift)** — Screenshot & SVG design theme remapper with OKLCH lightness preservation, CIEDE2000 perceptual clustering, and WCAG contrast auditing *(Next.js, React, TypeScript)*
-- 📱 **[LifeOS](https://github.com/Ciatel-Arlanta/LifeOS)** — Personal all-in-one productivity and lifestyle OS app *(Expo, React Native, TypeScript)*
-- 💬 **[Fork-Chat](https://github.com/Ciatel-Arlanta/Fork-Chat)** — Dual-panel local LLM chat app with persistent context and ephemeral scratchpad chat *(FastAPI, Next.js, llama.cpp)*
-- 🎬 **[Binge-Scroller](https://github.com/Ciatel-Arlanta/Binge-Scroller)** — Reels-style endless vertical scrolling experience for local video files with smart chunking *(Python, Flutter)*
+- 🎙️ **[luma-ai-interview](https://github.com/Aphelion-o/luma-ai-interview)** — End-to-end AI hiring platform with LiveKit real-time voice agent, resume scoring, and Monaco code editor *(Next.js, FastAPI, LiveKit, Convex)*
+- 🤖 **[DS-geometric-shepherding-rl](https://github.com/Infinity-002/DS-geometric-shepherding-rl)** — Multi-agent geometric shepherding & reinforcement learning benchmark with behavioral cloning *(Python, Streamlit, PyTorch)*
+- ⚖️ **[Legal-Document-Analysis-Chatbot](https://github.com/Ciatel-Arlanta/Legal-Document-Analysis-Chatbot)** — Streamlit & LangChain powered RAG chatbot with InLegalBERT and OCR for legal contract analysis *(Python, LangChain, Chroma)*
+- 📄 **[Document-Classifier-Internship](https://github.com/Infinity-002/Document-Classifier-Internship)** — Automated multi-class document classification and NLP processing pipeline *(Python, ML)*
+- 🎮 **[Java-MiniGames](https://github.com/Ariaryy/Java-MiniGames)** — Desktop 2D arcade mini-game collection *(Java, libGDX, Gradle)*
 
 ---
 
@@ -24,8 +25,8 @@ interests: [TypeScript, Python, Next.js, AI/RL, Systems]
 | :--- | :--- |
 | **Languages** | `TypeScript` `JavaScript` `Python` `Java` `HTML5` `CSS3` `Shell` |
 | **Frontend & Mobile** | `React` `Next.js` `React Native` `Expo` `Tailwind CSS` |
-| **Backend & Data** | `Node.js` `FastAPI` `PostgreSQL` `REST APIs` |
-| **AI / Machine Learning** | `PyTorch` `Gymnasium` `Reinforcement Learning` |
+| **Backend & Data** | `Node.js` `FastAPI` `PostgreSQL` `Convex` `REST APIs` |
+| **AI / Machine Learning** | `PyTorch` `LangChain` `Reinforcement Learning` `Gymnasium` |
 | **DevOps & Tools** | `Git` `GitHub Actions` `Docker` `Linux` `Vercel` |
 
 ---
@@ -41,8 +42,5 @@ interests: [TypeScript, Python, Next.js, AI/RL, Systems]
   </a>
   <a href="https://x.com/ciatelarlanta" target="_blank">
     <img src="https://img.shields.io/badge/X-@ciatelarlanta-000000?style=flat&logo=x&logoColor=white" alt="X (Twitter)" />
-  </a>
-  <a href="https://github.com/Ciatel-Arlanta" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Ciatel--Arlanta-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
