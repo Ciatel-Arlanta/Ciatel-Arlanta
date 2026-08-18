@@ -33,8 +33,14 @@ interests: [TypeScript, Python, Next.js, AI/RL, Systems]
 ### 🌐 Connect With Me
 
 <p align="left">
+  <a href="https://achintyakj.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-achintyakj.vercel.app-2563EB?style=flat&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/achintyakj" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-achintyakj-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://x.com/ciatelarlanta" target="_blank">
-    <img src="https://img.shields.io/badge/X-@ciatelarlanta-000000?style=flat&logo=x&logoColor=white" alt="X (formerly Twitter)" />
+    <img src="https://img.shields.io/badge/X-@ciatelarlanta-000000?style=flat&logo=x&logoColor=white" alt="X (Twitter)" />
   </a>
   <a href="https://github.com/Ciatel-Arlanta" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Ciatel--Arlanta-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
