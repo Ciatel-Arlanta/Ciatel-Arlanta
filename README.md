@@ -1,4 +1,4 @@
-# Hi, I'm Achintya 👋
+# Hi, I'm Achintya 👋 &nbsp; [![Views](https://u8views.com/api/v1/github/profiles/107200959/views/total-count.svg)](https://u8views.com/github/Ciatel-Arlanta)
 
 ```yaml
 role: Full-Stack Developer & Builder
