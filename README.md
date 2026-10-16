@@ -11,9 +11,9 @@ interests: [TypeScript, Python, Next.js, AI/RL, Systems]
 
 ### 📌 Pinned & Featured Projects
 
+- ⏱️ **[Toki](https://github.com/Ciatel-Arlanta/Toki)** — Quiet, local-first screen-time tracker for Windows & Hyprland: event-driven foreground and browser-domain tracking into a private SQLite DB, ~7 MB resident, no telemetry *(Rust, Tauri, Svelte, SQLite)*
 - 🎙️ **[luma-ai-interview](https://github.com/Aphelion-o/luma-ai-interview)** — End-to-end AI hiring platform with LiveKit real-time voice agent, resume scoring, and Monaco code editor *(Next.js, FastAPI, LiveKit, Convex)*
 - 🤖 **[DS-geometric-shepherding-rl](https://github.com/Infinity-002/DS-geometric-shepherding-rl)** — Multi-agent geometric shepherding & reinforcement learning benchmark with behavioral cloning *(Python, Streamlit, PyTorch)*
-- ⚖️ **[Legal-Document-Analysis-Chatbot](https://github.com/Ciatel-Arlanta/Legal-Document-Analysis-Chatbot)** — Streamlit & LangChain powered RAG chatbot with InLegalBERT and OCR for legal contract analysis *(Python, LangChain, Chroma)*
 - 📄 **[Document-Classifier-Internship](https://github.com/Infinity-002/Document-Classifier-Internship)** — Automated multi-class document classification and NLP processing pipeline *(Python, ML)*
 - 🎮 **[Java-MiniGames](https://github.com/Ariaryy/Java-MiniGames)** — Desktop 2D arcade mini-game collection *(Java, libGDX, Gradle)*
 
@@ -23,9 +23,9 @@ interests: [TypeScript, Python, Next.js, AI/RL, Systems]
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | `TypeScript` `JavaScript` `Python` `Java` `HTML5` `CSS3` `Shell` |
-| **Frontend & Mobile** | `React` `Next.js` `React Native` `Expo` `Tailwind CSS` |
-| **Backend & Data** | `Node.js` `FastAPI` `PostgreSQL` `Convex` `REST APIs` |
+| **Languages** | `TypeScript` `JavaScript` `Python` `Rust` `Java` `HTML5` `CSS3` `Shell` |
+| **Frontend & Mobile** | `React` `Next.js` `React Native` `Expo` `Svelte` `Tauri` `Tailwind CSS` |
+| **Backend & Data** | `Node.js` `FastAPI` `PostgreSQL` `SQLite` `Convex` `REST APIs` |
 | **AI / Machine Learning** | `PyTorch` `LangChain` `Reinforcement Learning` `Gymnasium` |
 | **DevOps & Tools** | `Git` `GitHub Actions` `Docker` `Linux` `Vercel` |
 
